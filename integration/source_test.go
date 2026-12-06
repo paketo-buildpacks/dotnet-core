@@ -374,7 +374,7 @@ func testSource(t *testing.T, context spec.G, it spec.S) {
 			})
 		})
 
-		context("when source app uses .NET 9", func() {
+		context("when source app uses .NET 11", func() {
 			it.Before(func() {
 				var err error
 				source, err = occam.Source(filepath.Join("testdata", "source-app-2"))

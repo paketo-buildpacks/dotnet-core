@@ -6,7 +6,7 @@ frameworks used by its dependencies. This app tests that use-case.
 
 This sample app is borrowed from @KieranJeffreySmart's
 [exploration](https://github.com/KieranJeffreySmart/dotnet-execute/blob/0e010ff4c4afc16a391cf145b20dc80bf1b91c1c/integration/testdata/solution_7)
-into .NET 7 support.
+into .NET 10 support.
 
 NOTE: This app can _only_ build in online mode. See discussion on [this
 RFC](https://github.com/paketo-buildpacks/rfcs/pull/185) for more context on
