@@ -427,7 +427,7 @@ func testSource(t *testing.T, context spec.G, it spec.S) {
 					WithBuildpacks(dotnetCoreBuildpack).
 					WithPullPolicy("never").
 					WithEnv(map[string]string{
-						"BP_DOTNET_PROJECT_PATH": "source_8",
+						"BP_DOTNET_PROJECT_PATH": "source",
 					}).
 					Execute(name, source)
 				Expect(err).NotTo(HaveOccurred(), logs.String())

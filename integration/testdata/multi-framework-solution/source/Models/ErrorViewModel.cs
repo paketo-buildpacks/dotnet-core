@@ -1,4 +1,4 @@
-namespace source_8_app.Models;
+namespace source_app.Models;
 
 public class ErrorViewModel
 {
