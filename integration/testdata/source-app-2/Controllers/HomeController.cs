@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using source_app_9.Models;
+using source_app_2.Models;
 
-namespace source_app_9.Controllers;
+namespace source_app_2.Controllers;
 
 public class HomeController : Controller
 {
