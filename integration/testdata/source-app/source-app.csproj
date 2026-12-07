@@ -9,6 +9,8 @@
     <SpaProxyLaunchCommand>npm start</SpaProxyLaunchCommand>
     <RootNamespace>source_app</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- breaks reproducible builds as `staticwebassets` manifest contains build timestamp for generated assets -->
+    <CompressionEnabled>false</CompressionEnabled>
   </PropertyGroup>
 
   <ItemGroup>
