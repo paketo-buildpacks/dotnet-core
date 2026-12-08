@@ -374,10 +374,10 @@ func testSource(t *testing.T, context spec.G, it spec.S) {
 			})
 		})
 
-		context("when source app uses .NET 9", func() {
+		context("when source app uses .NET 11", func() {
 			it.Before(func() {
 				var err error
-				source, err = occam.Source(filepath.Join("testdata", "source-app-9"))
+				source, err = occam.Source(filepath.Join("testdata", "source-app-2"))
 				Expect(err).NotTo(HaveOccurred())
 			})
 
@@ -399,7 +399,7 @@ func testSource(t *testing.T, context spec.G, it spec.S) {
 					Execute(image.ID)
 				Expect(err).NotTo(HaveOccurred())
 
-				Eventually(container).Should(Serve(ContainSubstring("<title>Home Page - source_app_9</title>")).OnPort(8080))
+				Eventually(container).Should(Serve(ContainSubstring("<title>Home Page - source_app_2</title>")).OnPort(8080))
 
 				Expect(logs).To(ContainLines(ContainSubstring("Buildpack for .NET Core SDK")))
 				Expect(logs).To(ContainLines(ContainSubstring("Buildpack for ICU")))
@@ -427,7 +427,7 @@ func testSource(t *testing.T, context spec.G, it spec.S) {
 					WithBuildpacks(dotnetCoreBuildpack).
 					WithPullPolicy("never").
 					WithEnv(map[string]string{
-						"BP_DOTNET_PROJECT_PATH": "source_8",
+						"BP_DOTNET_PROJECT_PATH": "source",
 					}).
 					Execute(name, source)
 				Expect(err).NotTo(HaveOccurred(), logs.String())
