@@ -22,27 +22,27 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/vsdbg'
-version = '0.6.54'
+version = '0.6.55'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/dotnet-core-sdk'
-version = '2.0.2'
+version = '2.0.3'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/icu'
-version = '0.11.5'
+version = '0.11.6'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '8.13.0'
+version = '8.14.1'
 optional = true
 
 [[order.group]]
@@ -52,7 +52,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/dotnet-core-aspnet-runtime'
-version = '2.0.1'
+version = '2.0.2'
 optional = true
 
 [[order.group]]
