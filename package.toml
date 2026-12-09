@@ -5,16 +5,16 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/dotnet-execute:1.2.52'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/dotnet-core-aspnet-runtime:2.0.1'
+uri = 'docker://docker.io/paketobuildpacks/dotnet-core-aspnet-runtime:2.0.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/dotnet-core-sdk:2.0.2'
+uri = 'docker://docker.io/paketobuildpacks/dotnet-core-sdk:2.0.3'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/icu:0.11.5'
+uri = 'docker://docker.io/paketobuildpacks/icu:0.11.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.13.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/dotnet-publish:1.3.21'
@@ -32,10 +32,10 @@ uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.10'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.11'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/vsdbg:0.6.54'
+uri = 'docker://docker.io/paketobuildpacks/vsdbg:0.6.55'
 
 [[targets]]
 os = 'linux'
