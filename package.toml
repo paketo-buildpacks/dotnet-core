@@ -14,7 +14,7 @@ uri = 'docker://docker.io/paketobuildpacks/dotnet-core-sdk:2.0.4'
 uri = 'docker://docker.io/paketobuildpacks/icu:0.11.7'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:9.0.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/dotnet-publish:1.3.22'
